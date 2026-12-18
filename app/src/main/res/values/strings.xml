@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LSPosed API 101 Template</string>
+    <string name="module_description">Clean libxposed API 101 module template by Aazim Ameen</string>
+</resources>
